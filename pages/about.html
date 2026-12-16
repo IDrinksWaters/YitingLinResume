@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about Yiting, a Game Design student at the University of California, Santa Cruz.">
+    <title>About — YITING</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+</head>
+
+<body>
+    <div class="site-background" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <a class="header-logo" href="../index.html" aria-label="Yiting homepage">
+            YITING
+        </a>
+
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+        >
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+            <a class="nav-link" href="about.html">About</a>
+
+            <div class="nav-dropdown">
+                <button
+                    class="nav-link dropdown-toggle"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    Works
+                    <span class="dropdown-indicator" aria-hidden="true">+</span>
+                </button>
+
+                <div class="dropdown-menu">
+                    <a href="../programming/index.html">Programming</a>
+                    <a href="../modeling/index.html">Modeling</a>
+                </div>
+            </div>
+
+            <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="content-page about-page">
+        <section class="about-layout page-container">
+            <div class="about-heading">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h1 class="page-title">ABOUT</h1>
+            </div>
+
+            <div class="about-content">
+                <p class="about-intro">
+                    Game Design student at UCSC
+                </p>
+
+                <p class="body-text">
+                    Being a Game Design student, I am always 
+                    interested in the intersection of 3D art and game development. 
+                    Creating environments, modeling 3D assets, and creating interactive ideas has
+                    always been my goal as a person who enjoys playing and developing games. 
+                </p>
+
+                <p class="body-text">
+                    My work spans both the artistic and technical sides of game development, 
+                    from 3D modeling and visual design to programming and UI implementation. 
+                    I primarily work with Blender, Unity, 3D Substance Painter and Godot.
+                </p>
+
+                <div class="about-details">
+                    <div class="about-detail">
+                        <span class="detail-label">EDUCATION</span>
+                        <p>University of California, Santa Cruz</p>
+                        <p class="detail-secondary">Game Design</p>
+                    </div>
+
+                    <div class="about-detail">
+                        <span class="detail-label">INTERESTS</span>
+                        <p>3D Modeling · Game Development · UI/UX</p>
+                    </div>
+
+                    <div class="about-detail">
+                        <span class="detail-label">TOOLS</span>
+                        <p>Blender · Unity · Godot</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

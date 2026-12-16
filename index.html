@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yiting - Game Design student, programmer, 3D modeler, and designer.">
+    <title>Yiting's Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="site-background" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <a class="header-logo" href="index.html" aria-label="Yiting homepage">
+            YITING
+        </a>
+
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+        >
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+            <a class="nav-link" href="pages/about.html">About</a>
+
+            <div class="nav-dropdown">
+                <button
+                    class="nav-link dropdown-toggle"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    Works
+                    <span class="dropdown-indicator" aria-hidden="true">+</span>
+                </button>
+
+                <div class="dropdown-menu">
+                    <a href="programming/index.html">Programming</a>
+                    <a href="modeling/index.html">Modeling</a>
+                </div>
+            </div>
+
+            <a class="nav-link" href="pages/contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="home-page">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h1 id="hero-title">YITING</h1>
+                <p class="hero-tagline">Programming / Modeling / Designing</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
