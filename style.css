@@ -710,3 +710,534 @@ body {
         font-size: 0.9rem;
     }
 }
+
+
+/* --------FOR PROGRAMMING GALLERIES ---------- */
+
+/* ---------- Programming banner --------- */
+
+.programming-banner {
+    position: relative;
+
+    display: flex;
+    align-items: flex-end;
+
+    width: 100%;
+    aspect-ratio: 16 / 3;
+    min-height: 230px;
+    max-height: 420px;
+
+    padding: clamp(24px, 5vw, 80px);
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.05)
+    ),
+    url("assets/images/programming_banner.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.banner-content {
+    position: relative;
+    z-index: 1;
+}
+
+.programming-banner .eyebrow {
+    margin-bottom: 12px;
+}
+
+.programming-banner h1 {
+    font-family: var(--font-display);
+    font-size: clamp(3.5rem, 10vw, 9rem);
+    font-weight: normal;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    color: var(--color-white);
+}
+
+/* -------- Gallery container ---------- */
+
+.programming-gallery {
+    padding-top: 90px;
+    padding-bottom: 100px;
+}
+
+.gallery-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    margin-bottom: 45px;
+}
+
+.gallery-heading .eyebrow {
+    margin-bottom: 12px;
+}
+
+.gallery-count {
+    padding-bottom: 8px;
+
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    color: var(--color-link-water);
+}
+
+/* ---------- Project grid -------- */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(24px, 4vw, 65px);
+    row-gap: 65px;
+}
+
+.project-card {
+    display: block;
+    min-width: 0;
+}
+
+/* ------- Project thumbnail ---------- */
+
+.project-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+
+    overflow: hidden;
+    background: #171717;
+
+    transition:
+        transform 0.45s ease,
+        box-shadow 0.45s ease;
+}
+
+.image-placeholder {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #242424,
+        #101010
+    );
+
+    color: rgba(255, 255, 255, 0.45);
+
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    letter-spacing: 0.16em;
+
+    transition:
+        background 0.45s ease,
+        color 0.45s ease;
+}
+
+.image-placeholder span:last-child {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    letter-spacing: 0.05em;
+    opacity: 0.5;
+}
+
+/* ---------- Project information ---------- */
+
+.project-information {
+    padding-top: 20px;
+}
+
+.project-title-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.project-title-row h3 {
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 2.3vw, 2.2rem);
+    font-weight: normal;
+    line-height: 1.15;
+    color: var(--color-white);
+}
+
+.project-number {
+    flex-shrink: 0;
+    font-size: 0.8rem;
+    color: var(--color-link-water);
+}
+
+.project-information p {
+    max-width: 480px;
+    margin-top: 12px;
+
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--color-link-water);
+}
+
+.project-category {
+    display: inline-block;
+    margin-top: 18px;
+
+    font-size: 0.7rem;
+    letter-spacing: 0.13em;
+    color: var(--color-link-water);
+}
+
+/* ---------- Hover effects ---------- */
+
+.project-card:hover .project-image {
+    transform: translateY(-7px) scale(1.015);
+
+    box-shadow:
+        0 12px 40px rgba(255, 255, 255, 0.10),
+        0 0 25px rgba(255, 255, 255, 0.06);
+}
+
+.project-card:hover .image-placeholder {
+    background: linear-gradient(
+        135deg,
+        #383838,
+        #171717
+    );
+
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.project-card:hover .project-title-row h3 {
+    color: var(--color-link-water);
+}
+
+/* ---------- Gallery footer ---------- */
+
+.gallery-footer {
+    display: flex;
+    justify-content: flex-start;
+
+    margin-top: 100px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- Programming responsive layout ---------- */
+
+@media (max-width: 900px) {
+    .programming-banner {
+        aspect-ratio: 16 / 4;
+        min-height: 220px;
+    }
+
+    .programming-gallery {
+        padding-top: 65px;
+    }
+
+    .project-grid {
+        column-gap: 25px;
+        row-gap: 50px;
+    }
+}
+
+@media (max-width: 600px) {
+    .programming-banner {
+        aspect-ratio: 4 / 3;
+        min-height: 260px;
+        padding: 24px;
+    }
+
+    .programming-banner h1 {
+        font-size: clamp(3rem, 13vw, 5rem);
+    }
+
+    .programming-gallery {
+        padding-top: 50px;
+        padding-bottom: 70px;
+    }
+
+    .gallery-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+        margin-bottom: 30px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+        row-gap: 45px;
+    }
+
+    .project-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .project-title-row h3 {
+        font-size: 1.7rem;
+    }
+
+    .gallery-footer {
+        margin-top: 65px;
+    }
+}
+
+/* ---------- Touch devices ---------- */
+
+@media (hover: none) {
+    .project-card:hover .project-image {
+        transform: none;
+        box-shadow: none;
+    }
+}
+
+
+/* ========================================
+   PROJECT DETAIL PAGE
+======================================== */
+
+.project-detail-page {
+    padding-top: var(--header-height);
+    min-height: 100vh;
+}
+
+.project-slideshow {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 3;
+    min-height: 260px;
+    overflow: hidden;
+    background: #111;
+}
+
+.slideshow-images {
+    position: absolute;
+    inset: 0;
+}
+
+.slideshow-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.7s ease;
+}
+
+.slideshow-image.is-active {
+    opacity: 1;
+}
+
+.slideshow-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.55),
+        transparent 75%
+    );
+    pointer-events: none;
+}
+
+.slideshow-title {
+    position: absolute;
+    left: var(--page-padding);
+    bottom: 12%;
+    z-index: 2;
+    color: white;
+    pointer-events: none;
+}
+
+.slideshow-title span,
+.section-eyebrow {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    opacity: 0.7;
+}
+
+.slideshow-title h1 {
+    max-width: 900px;
+    margin-top: 12px;
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 6vw, 6.5rem);
+    font-weight: normal;
+    line-height: 0.95;
+}
+
+.slideshow-control {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: 3;
+    width: 12%;
+    border: none;
+    color: white;
+    background: transparent;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    font-size: 2rem;
+}
+
+.slideshow-previous {
+    left: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.25),
+        transparent
+    );
+}
+
+.slideshow-next {
+    right: 0;
+    background: linear-gradient(
+        270deg,
+        rgba(255, 255, 255, 0.25),
+        transparent
+    );
+}
+
+.project-slideshow:hover .slideshow-control,
+.slideshow-control:focus-visible {
+    opacity: 1;
+}
+
+.slideshow-counter {
+    position: absolute;
+    right: var(--page-padding);
+    bottom: 28px;
+    z-index: 3;
+    color: white;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    letter-spacing: 0.12em;
+}
+
+.counter-divider {
+    padding: 0 7px;
+    opacity: 0.5;
+}
+
+/* Project information */
+
+.project-detail-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(50px, 9vw, 150px);
+    padding: clamp(70px, 9vw, 130px) var(--page-padding);
+}
+
+.project-description h2,
+.project-contribution h2 {
+    margin: 18px 0 28px;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: normal;
+}
+
+.project-description p,
+.project-contribution p {
+    max-width: 650px;
+    margin-bottom: 20px;
+    font-family: var(--font-body);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.external-project-link,
+.project-page-footer a {
+    display: inline-block;
+    margin-top: 25px;
+    color: white;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    transition: opacity 0.25s ease;
+}
+
+.external-project-link:hover,
+.project-page-footer a:hover {
+    opacity: 0.6;
+}
+
+.contribution-item {
+    padding: 22px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contribution-item h3 {
+    margin-bottom: 10px;
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: normal;
+    letter-spacing: 0.04em;
+}
+
+.contribution-item p {
+    margin-bottom: 0;
+}
+
+.project-page-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px var(--page-padding);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.project-page-footer a {
+    margin-top: 0;
+}
+
+.project-page-footer span {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    opacity: 0.6;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .project-detail-content {
+        gap: 45px;
+    }
+}
+
+@media (max-width: 700px) {
+    .project-slideshow {
+        aspect-ratio: 4 / 3;
+        min-height: 300px;
+    }
+
+    .slideshow-title {
+        bottom: 15%;
+    }
+
+    .slideshow-title h1 {
+        font-size: clamp(2.3rem, 10vw, 4rem);
+    }
+
+    .slideshow-control {
+        width: 18%;
+        opacity: 1;
+    }
+
+    .project-detail-content {
+        grid-template-columns: 1fr;
+        gap: 65px;
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+}

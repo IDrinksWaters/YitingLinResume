@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tidal Void - UI design and implementation portfolio project.">
+    <title>TIDAL VOID — YITING</title>
+
+    <link rel="stylesheet" href="../../style.css">
+    <script src="../../script.js" defer></script>
+</head>
+
+<body>
+    <div class="site-background" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <a class="header-logo" href="../../index.html">YITING</a>
+
+        <button class="menu-toggle" type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+            <a class="nav-link" href="../../pages/about.html">About</a>
+
+            <div class="nav-dropdown">
+                <button class="nav-link dropdown-toggle" type="button" aria-expanded="false">
+                    Works
+                    <span class="dropdown-indicator" aria-hidden="true">+</span>
+                </button>
+                <div class="dropdown-menu">
+                    <a href="../index.html">Programming</a>
+                    <a href="../../modeling/index.html">Modeling</a>
+                </div>
+            </div>
+
+            <a class="nav-link" href="../../pages/contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="project-detail-page">
+
+        <section class="project-slideshow" aria-label="Tidal Void screenshots">
+            <div class="slideshow-images">
+                <img class="slideshow-image is-active"
+                     src="../../assets/images/tidal_void/screenshot_01.png"
+                     alt="Tidal Void screenshot 1">
+                <img class="slideshow-image"
+                     src="../../assets/images/tidal_void/screenshot_02.png"
+                     alt="Tidal Void screenshot 2">
+                <img class="slideshow-image"
+                     src="../../assets/images/tidal_void/screenshot_03.png"
+                     alt="Tidal Void screenshot 3">
+                <img class="slideshow-image"
+                     src="../../assets/images/tidal_void/screenshot_04.png"
+                     alt="Tidal Void screenshot 4">
+            </div>
+
+            <div class="slideshow-overlay"></div>
+
+            <div class="slideshow-title">
+                <span>GAME PROJECT / 03</span>
+                <h1>TIDAL VOID</h1>
+            </div>
+
+            <button class="slideshow-control slideshow-previous"
+                    type="button" aria-label="Previous image">
+                <span aria-hidden="true">←</span>
+            </button>
+
+            <button class="slideshow-control slideshow-next"
+                    type="button" aria-label="Next image">
+                <span aria-hidden="true">→</span>
+            </button>
+
+            <div class="slideshow-counter" aria-live="polite">
+                <span class="current-slide">01</span>
+                <span class="counter-divider">/</span>
+                <span class="total-slides">02</span>
+            </div>
+        </section>
+
+        <section class="project-detail-content">
+            <div class="project-description">
+                <span class="section-eyebrow">01 / OVERVIEW</span>
+                <h2>ABOUT THE PROJECT</h2>
+
+                <p>
+                    Tidal Void is a collaborative game project centered
+                    around exploration. Its interface plays an important
+                    role in presenting information and supporting the
+                    player's experience.
+                </p>
+
+                <p>
+                    The project involved designing and implementing UI
+                    elements that fit the game's exploration-focused
+                    gameplay.
+                </p>
+
+                <a class="external-project-link"
+                   href="https://cmoll24.itch.io/tidal-void"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    VIEW GAME ON ITCH.IO ↗
+                </a>
+            </div>
+
+            <div class="project-contribution">
+                <span class="section-eyebrow">02 / CONTRIBUTION</span>
+                <h2>MY ROLE</h2>
+
+                <p>
+                    I focused on the design and implementation of the
+                    game's user interface, working alongside the
+                    multidisciplinary development team.
+                </p>
+
+                <div class="contribution-item">
+                    <h3>UI DESIGN</h3>
+                    <p>
+                        Designed interface elements to support the
+                        exploration gameplay and communicate information
+                        to the player.
+                    </p>
+                </div>
+
+                <div class="contribution-item">
+                    <h3>UI IMPLEMENTATION</h3>
+                    <p>
+                        Implemented the user interface within the game
+                        and worked with the team throughout production.
+                    </p>
+                </div>
+
+                <div class="contribution-item">
+                    <h3>TOOLS</h3>
+                    <p>Godot / GDScript</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="project-page-footer">
+            <a href="../index.html">← BACK TO PROGRAMMING</a>
+            <span>03 / 05</span>
+        </footer>
+
+    </main>
+</body>
+</html>

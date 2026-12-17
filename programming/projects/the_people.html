@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The People - A solo-developed interactive horror story.">
+    <title>THE PEOPLE - YITING</title>
+
+    <link rel="stylesheet" href="../../style.css">
+    <script src="../../script.js" defer></script>
+</head>
+
+<body>
+    <div class="site-background" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <a class="header-logo" href="../../index.html">YITING</a>
+
+        <button class="menu-toggle" type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+            <a class="nav-link" href="../../pages/about.html">About</a>
+
+            <div class="nav-dropdown">
+                <button class="nav-link dropdown-toggle" type="button" aria-expanded="false">
+                    Works
+                    <span class="dropdown-indicator" aria-hidden="true">+</span>
+                </button>
+                <div class="dropdown-menu">
+                    <a href="../index.html">Programming</a>
+                    <a href="../../modeling/index.html">Modeling</a>
+                </div>
+            </div>
+
+            <a class="nav-link" href="../../pages/contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="project-detail-page">
+
+        <section class="project-slideshow" aria-label="The People screenshots">
+            <div class="slideshow-images">
+                <img class="slideshow-image is-active"
+                     src="../../assets/images/the_people/screenshot_01.png"
+                     alt="The People screenshot 1">
+                <img class="slideshow-image"
+                     src="../../assets/images/the_people/screenshot_02.png"
+                     alt="The People screenshot 2">
+                <img class="slideshow-image"
+                     src="../../assets/images/the_people/screenshot_03.png"
+                     alt="The People screenshot 3">
+            </div>
+
+            <div class="slideshow-overlay"></div>
+
+            <div class="slideshow-title">
+                <span>GAME PROJECT</span>
+                <h1>THE PEOPLE</h1>
+            </div>
+
+            <button class="slideshow-control slideshow-previous"
+                    type="button" aria-label="Previous image">
+                <span aria-hidden="true">←</span>
+            </button>
+
+            <button class="slideshow-control slideshow-next"
+                    type="button" aria-label="Next image">
+                <span aria-hidden="true">→</span>
+            </button>
+
+            <div class="slideshow-counter" aria-live="polite">
+                <span class="current-slide">01</span>
+                <span class="counter-divider">/</span>
+                <span class="total-slides">02</span>
+            </div>
+        </section>
+
+        <section class="project-detail-content">
+            <div class="project-description">
+                <span class="section-eyebrow">OVERVIEW</span>
+                <h2>ABOUT THE PROJECT</h2>
+
+                <p>
+                    The People is a text based horror game built around storytelling, player wake up after a car crash and the world
+                    had turned into a zombie apocalypse. The player must navigate through the world and safely made it out of the city.
+                    The game features 10+ different endings based on the player's choices and actions throughout the game.
+                </p>
+
+                <p>
+                    Developed independently, the project explores the extend which Twine was able to build atmosphere and tension through interactive storytelling.
+                </p>
+
+                <a class="external-project-link"
+                   href="https://idrinkcoldwater.itch.io/the-people-twine-game"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    PLAY ON ITCH.IO ↗
+                </a>
+            </div>
+
+            <div class="project-contribution">
+                <span class="section-eyebrow">CONTRIBUTION</span>
+                <h2>MY ROLE</h2>
+
+                <p>
+                    This was a solo developed project. I handled the
+                    creation of the interactive text based experience. And the underlying code
+                </p>
+
+                <div class="contribution-item">
+                    <h3>STORYTELLING</h3>
+                    <p>
+                        Developed the narrative experience and all the endings based on player's choices.
+                    </p>
+                </div>
+
+                <div class="contribution-item">
+                    <h3>TOOLS</h3>
+                    <p>Twine</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="project-page-footer">
+            <a href="../index.html">← BACK TO PROGRAMMING</a>
+        </footer>
+
+    </main>
+</body>
+</html>

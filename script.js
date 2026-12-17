@@ -77,3 +77,90 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 });
+
+
+/* ========================================
+   PROJECT IMAGE SLIDESHOW
+======================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+    const slideshow = document.querySelector(".project-slideshow");
+
+    if (!slideshow) {
+        return;
+    }
+
+    const images = Array.from(
+        slideshow.querySelectorAll(".slideshow-image")
+    );
+
+    const previousButton = slideshow.querySelector(".slideshow-previous");
+    const nextButton = slideshow.querySelector(".slideshow-next");
+    const currentCounter = slideshow.querySelector(".current-slide");
+    const totalCounter = slideshow.querySelector(".total-slides");
+
+    if (images.length === 0) {
+        return;
+    }
+
+    let currentIndex = 0;
+    let slideshowInterval;
+    let isHovered = false;
+
+    totalCounter.textContent = String(images.length).padStart(2, "0");
+
+    function showImage(index) {
+        currentIndex = (index + images.length) % images.length;
+
+        images.forEach((image, i) => {
+            image.classList.toggle("is-active", i === currentIndex);
+        });
+
+        currentCounter.textContent = String(currentIndex + 1).padStart(2, "0");
+    }
+
+    function nextImage() {
+        showImage(currentIndex + 1);
+    }
+
+    function previousImage() {
+        showImage(currentIndex - 1);
+    }
+
+    function stopSlideshow() {
+        clearInterval(slideshowInterval);
+    }
+
+    function startSlideshow() {
+        stopSlideshow();
+
+        if (isHovered || images.length < 2) {
+            return;
+        }
+
+        slideshowInterval = setInterval(nextImage, 3000);
+    }
+
+    nextButton.addEventListener("click", () => {
+        nextImage();
+        startSlideshow();
+    });
+
+    previousButton.addEventListener("click", () => {
+        previousImage();
+        startSlideshow();
+    });
+
+    slideshow.addEventListener("mouseenter", () => {
+        isHovered = true;
+        stopSlideshow();
+    });
+
+    slideshow.addEventListener("mouseleave", () => {
+        isHovered = false;
+        startSlideshow();
+    });
+
+    showImage(0);
+    startSlideshow();
+});
