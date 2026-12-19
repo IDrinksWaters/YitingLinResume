@@ -11,8 +11,8 @@
 }
 
 @font-face {
-  font-family: "Glacier Indifference";
-  src: url("assets/fonts/GlacierIndifference-Regular.otf") format("opentype");
+  font-family: "Glacial Indifference";
+  src: url("assets/fonts/GlacialIndifference-Regular.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -36,7 +36,7 @@
     );
 
   --font-display: "Anton", Impact, sans-serif;
-  --font-body: "Glacier Indifference", Arial, sans-serif;
+  --font-body: "Glacial Indifference", Arial, sans-serif;
 
   --page-padding: clamp(24px, 5vw, 90px);
   --header-height: 90px;
@@ -91,13 +91,9 @@ button {
   background-color: var(--color-black);
 
   /*
-     Replace this file with your supplied background PNG.
-     Keep the filename or update this path when you add it.
+     To add a background image later, place it in assets/backgrounds/ and set
+     background-image, background-position, background-size and background-repeat here.
   */
-  background-image: url("assets/backgrounds/background.png");
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
 
   pointer-events: none;
 }
@@ -222,7 +218,6 @@ main {
 }
 
 .nav-dropdown:hover .dropdown-menu,
-.nav-dropdown:focus-within .dropdown-menu,
 .nav-dropdown.is-open .dropdown-menu {
   opacity: 1;
   visibility: visible;
@@ -813,6 +808,13 @@ body {
     box-shadow 0.45s ease;
 }
 
+.project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .image-placeholder {
   position: absolute;
   inset: 0;
@@ -1315,12 +1317,19 @@ body {
 .modeling-card-image {
   width: 100%;
   height: 100%;
-  object-position: center center;
   display: block;
   opacity: 1;
   transition:
     opacity 0.45s ease,
     transform 0.55s ease;
+}
+
+.modeling-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
 }
 
 .modeling-card-overlay {

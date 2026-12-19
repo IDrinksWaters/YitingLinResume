@@ -64,9 +64,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Close menus with Escape
     document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape") {
+        if (event.key !== "Escape") {
+            return;
+        }
+
+        if (navigation.classList.contains("is-open")) {
             setMenuOpen(false);
             menuToggle.focus();
+        } else if (dropdown.classList.contains("is-open")) {
+            setDropdownOpen(false);
+            dropdownToggle.focus();
         }
     });
 
@@ -168,10 +175,16 @@ document.addEventListener("DOMContentLoaded", () => {
 document.addEventListener("DOMContentLoaded", () => {
     const galleryCards = document.querySelectorAll(".modeling-card");
     const mediaLibrary = document.querySelector(".modeling-media-library");
-
     const modal = document.getElementById("modeling-modal");
+
+    // This section only applies to the modeling page
+    if (!modal || !mediaLibrary || galleryCards.length === 0) {
+        return;
+    }
+
     const modalTitle = document.getElementById("modeling-modal-title");
     const modalDescription = document.getElementById("modeling-modal-description");
+    const modalDescriptionBlock = modal.querySelector(".modeling-modal-description");
     const mediaContent = document.getElementById("modeling-media-content");
 
     const previousButton = modal.querySelector(".modeling-media-previous");
@@ -212,7 +225,10 @@ document.addEventListener("DOMContentLoaded", () => {
         currentIndex = 0;
 
         modalTitle.textContent = card.querySelector("h3").textContent;
-        modalDescription.textContent = "(enter your text here)";
+
+        const description = mediaGroup.dataset.description || "";
+        modalDescription.textContent = description;
+        modalDescriptionBlock.hidden = !description;
 
         updateMedia();
 
