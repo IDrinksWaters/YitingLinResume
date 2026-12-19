@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+      content="3D modeling and environment art portfolio by Yiting.">
+    <title>Modeling - YITING</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="site-background" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="header-logo" href="../index.html" aria-label="Yiting homepage">
+            YITING
+        </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation"
+        aria-label="Main navigation">
+        <a class="nav-link" href="../pages/about.html">About</a>
+
+        <div class="nav-dropdown">
+          <button
+            class="nav-link dropdown-toggle"
+            type="button"
+            aria-expanded="false"
+          >
+                    Works
+                    <span class="dropdown-indicator" aria-hidden="true">+</span>
+                </button>
+
+          <div class="dropdown-menu">
+            <a href="../programming/index.html">Programming</a>
+            <a href="index.html">Modeling</a>
+          </div>
+        </div>
+
+        <a class="nav-link" href="../pages/contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="modeling-page">
+      <section class="modeling-layout">
+        <aside class="modeling-introduction">
+          <h1 class="page-title">MODELING</h1>
+
+          <div class="modeling-introduction-content">
+            <span class="eyebrow">3D ART / ENVIRONMENTS / PROPS</span>
+
+            <p class="body-text">
+                        I mainly work with Blender and Substance Painter to create 3D models for my school projects and group projects, focusing on environment art and props.
+                        My style spans both low poly and high poly, depending on the project requirements. Some work are for practing texturing and shading, while others are game-ready.
+          </div>
+        </aside>
+
+        <section class="modeling-gallery" aria-label="3D modeling gallery">
+          <div class="modeling-gallery-heading">
+            <h2 class="section-title">MY WORKS</h2>
+            <p class="gallery-count">18 WORKS</p>
+          </div>
+
+          <div class="modeling-grid" id="modeling-grid">
+            <button class="modeling-card" type="button" data-work="porter_quad">
+              <div class="modeling-card-image">
+                <img src="../assets/images/modeling_gallary/porter_quad_01.png"
+                  alt="Porter Quad">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>PORTER QUAD</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button"
+              data-work="stereo_speaker">
+              <div class="modeling-card-image">
+                <img
+                  src="../assets/images/modeling_gallary/stereo_speaker_01.png"
+                  alt="Stereo Speaker">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>STEREO SPEAKER</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button" data-work="intercom">
+              <div class="modeling-card-image">
+                <img src="../assets/images/modeling_gallary/intercom_01.png"
+                  alt="Intercom">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>INTERCOM</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button"
+              data-work="computer_screen">
+              <div class="modeling-card-image">
+                <img
+                  src="../assets/images/modeling_gallary/computer_screen_01.png"
+                  alt="Computer Screen">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>COMPUTER SCREEN</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button"
+              data-work="surveillance">
+              <div class="modeling-card-image">
+                <img src="../assets/images/modeling_gallary/surveillance_01.png"
+                  alt="Surveillance">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>SURVEILLANCE</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button"
+              data-work="computer_tower">
+              <div class="modeling-card-image">
+                <img
+                  src="../assets/images/modeling_gallary/computer_tower_01.png"
+                  alt="Computer Tower">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>COMPUTER TOWER</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button" data-work="lab_chair">
+              <div class="modeling-card-image">
+                <img src="../assets/images/modeling_gallary/lab_chair_01.png"
+                  alt="Lab Chair">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>LAB CHAIR</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button"
+              data-work="interior_design">
+              <div class="modeling-card-image">
+                <img
+                  src="../assets/images/modeling_gallary/interior_design_01.png"
+                  alt="Interior Design">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>INTERIOR DESIGN</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button"
+              data-work="plasma_rifle">
+              <div class="modeling-card-image">
+                <img src="../assets/images/modeling_gallary/plasma_rifle_01.png"
+                  alt="Plasma Rifle">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>PLASMA RIFLE</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button"
+              data-work="elemental_staff">
+              <div class="modeling-card-image">
+                <img
+                  src="../assets/images/modeling_gallary/elemental_staff_01.png"
+                  alt="Elemental Staff">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>ELEMENTAL STAFF</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button"
+              data-work="elemental_bow">
+              <div class="modeling-card-image">
+                <img
+                  src="../assets/images/modeling_gallary/elemental_bow_01.png"
+                  alt="Elemental Bow">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>ELEMENTAL BOW</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button"
+              data-work="night_bedroom">
+              <div class="modeling-card-image">
+                <img
+                  src="../assets/images/modeling_gallary/night_bedroom_01.png"
+                  alt="Night Bedroom">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>NIGHT BEDROOM</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button" data-work="table_files">
+              <div class="modeling-card-image">
+                <img src="../assets/images/modeling_gallary/table_files_01.png"
+                  alt="Table Files">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>TABLE FILES</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button"
+              data-work="shopping_block">
+              <div class="modeling-card-image">
+                <img
+                  src="../assets/images/modeling_gallary/shopping_block_01.png"
+                  alt="Shopping Block">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>SHOPPING BLOCK</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button" data-work="messy_desk">
+              <div class="modeling-card-image">
+                <img src="../assets/images/modeling_gallary/messy_desk_01.png"
+                  alt="Messy Desk">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>MESSY DESK</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button" data-work="laptop">
+              <div class="modeling-card-image">
+                <img src="../assets/images/modeling_gallary/laptop_01.png"
+                  alt="Laptop">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>LAPTOP</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button" data-work="ruby_key">
+              <div class="modeling-card-image">
+                <img src="../assets/images/modeling_gallary/ruby_key.png"
+                  alt="Ruby Key">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>RUBY KEY</h3>
+              </div>
+            </button>
+
+            <button class="modeling-card" type="button"
+              data-work="purple_scythe">
+              <div class="modeling-card-image">
+                <img
+                  src="../assets/images/modeling_gallary/purple_scythe_01.png"
+                  alt="Purple Scythe">
+              </div>
+              <div class="modeling-card-overlay">
+                <h3>PURPLE SCYTHE</h3>
+              </div>
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <div class="modeling-footer">
+        <a href="../index.html" class="text-link">← BACK TO HOME</a>
+      </div>
+    </main>
+
+    <div class="modeling-modal" id="modeling-modal" aria-hidden="true">
+      <div class="modeling-modal-backdrop" data-modal-close></div>
+
+      <section
+        class="modeling-modal-window"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modeling-modal-title"
+      >
+        <button
+          class="modeling-modal-close"
+          type="button"
+          aria-label="Close project"
+          data-modal-close
+        >
+                ×
+            </button>
+
+        <div class="modeling-modal-information">
+          <div class="modeling-modal-name">
+            <span class="eyebrow">3D MODELING</span>
+            <h2 id="modeling-modal-title"></h2>
+          </div>
+
+          <div class="modeling-modal-description">
+            <span class="eyebrow">DESCRIPTION</span>
+            <p id="modeling-modal-description">(enter your text here)</p>
+          </div>
+        </div>
+
+        <div class="modeling-media-viewer">
+          <div class="modeling-media-content" id="modeling-media-content"></div>
+
+          <button
+            class="modeling-media-control modeling-media-previous"
+            type="button"
+            aria-label="Previous image"
+          >
+                    ←
+                </button>
+
+          <button
+            class="modeling-media-control modeling-media-next"
+            type="button"
+            aria-label="Next image"
+          >
+                    →
+                </button>
+
+          <div class="modeling-media-counter">
+                    <span id="modeling-current-media">01</span>
+                    /
+                    <span id="modeling-total-media">01</span>
+                </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="modeling-media-library" hidden>
+      <div data-work-media="porter_quad">
+        <img src="../assets/images/modeling_gallary/porter_quad_01.png"
+          alt="Porter Quad 1">
+        <img src="../assets/images/modeling_gallary/porter_quad_02.png"
+          alt="Porter Quad 2">
+        <img src="../assets/images/modeling_gallary/porter_quad_03.png"
+          alt="Porter Quad 3">
+        <img src="../assets/images/modeling_gallary/porter_quad_04.png"
+          alt="Porter Quad 4">
+        <img src="../assets/images/modeling_gallary/porter_quad_05.png"
+          alt="Porter Quad 5">
+        <img src="../assets/images/modeling_gallary/porter_quad_06.png"
+          alt="Porter Quad 6">
+        <img src="../assets/images/modeling_gallary/porter_quad_07.png"
+          alt="Porter Quad 7">
+      </div>
+
+      <div data-work-media="stereo_speaker">
+        <img src="../assets/images/modeling_gallary/stereo_speaker_01.png"
+          alt="Stereo Speaker 1">
+        <img src="../assets/images/modeling_gallary/stereo_speaker_02.png"
+          alt="Stereo Speaker 2">
+        <img src="../assets/images/modeling_gallary/stereo_speaker_03.png"
+          alt="Stereo Speaker 3">
+        <img src="../assets/images/modeling_gallary/stereo_speaker_04.png"
+          alt="Stereo Speaker 4">
+        <img src="../assets/images/modeling_gallary/stereo_speaker_05.png"
+          alt="Stereo Speaker 5">
+        <img src="../assets/images/modeling_gallary/stereo_speaker_06.png"
+          alt="Stereo Speaker 6">
+      </div>
+
+      <div data-work-media="intercom">
+        <img src="../assets/images/modeling_gallary/intercom_01.png"
+          alt="Intercom 1">
+        <img src="../assets/images/modeling_gallary/intercom_02.png"
+          alt="Intercom 2">
+        <img src="../assets/images/modeling_gallary/intercom_03.png"
+          alt="Intercom 3">
+      </div>
+
+      <div data-work-media="computer_screen">
+        <img src="../assets/images/modeling_gallary/computer_screen_01.png"
+          alt="Computer Screen 1">
+        <img src="../assets/images/modeling_gallary/computer_screen_02.png"
+          alt="Computer Screen 2">
+      </div>
+
+      <div data-work-media="surveillance">
+        <img src="../assets/images/modeling_gallary/surveillance_01.png"
+          alt="Surveillance 1">
+        <img src="../assets/images/modeling_gallary/surveillance_02.png"
+          alt="Surveillance 2">
+      </div>
+
+      <div data-work-media="computer_tower">
+        <img src="../assets/images/modeling_gallary/computer_tower_01.png"
+          alt="Computer Tower 1">
+        <img src="../assets/images/modeling_gallary/computer_tower_02.png"
+          alt="Computer Tower 2">
+      </div>
+
+      <div data-work-media="lab_chair">
+        <img src="../assets/images/modeling_gallary/lab_chair_01.png"
+          alt="Lab Chair 1">
+        <img src="../assets/images/modeling_gallary/lab_chair_02.png"
+          alt="Lab Chair 2">
+      </div>
+
+      <div data-work-media="interior_design" data-description="Interior design project for a bedroom.">
+        <img src="../assets/images/modeling_gallary/interior_design_01.png"
+          alt="Interior Design 1">
+        <img src="../assets/images/modeling_gallary/interior_design_02.png"
+          alt="Interior Design 2">
+        <img src="../assets/images/modeling_gallary/interior_design_03.png"
+          alt="Interior Design 3">
+        <img src="../assets/images/modeling_gallary/interior_design_04.png"
+          alt="Interior Design 4">
+      </div>
+
+      <div data-work-media="plasma_rifle">
+        <img src="../assets/images/modeling_gallary/plasma_rifle_01.png"
+          alt="Plasma Rifle 1">
+        <img src="../assets/images/modeling_gallary/plasma_rifle_02.png"""
+          alt="Plasma Rifle 2">
+        <img src="../assets/images/modeling_gallary/plasma_rifle_03.png"
+          alt="Plasma Rifle 3">
+      </div>
+
+      <div data-work-media="elemental_staff">
+        <img src="../assets/images/modeling_gallary/elemental_staff_01.png"
+          alt="Elemental Staff 1">
+        <img src="../assets/images/modeling_gallary/elemental_staff_02.png"
+          alt="Elemental Staff 2">
+        <img src="../assets/images/modeling_gallary/elemental_staff_03.png"
+          alt="Elemental Staff 3">
+        <img src="../assets/images/modeling_gallary/elemental_staff_04.png"
+          alt="Elemental Staff 4">
+        <img src="../assets/images/modeling_gallary/elemental_staff_05.png"
+          alt="Elemental Staff 5">
+        <img src="../assets/images/modeling_gallary/elemental_staff_06.png"
+          alt="Elemental Staff 6">
+      </div>
+
+      <div data-work-media="elemental_bow">
+        <img src="../assets/images/modeling_gallary/elemental_bow_01.png"
+          alt="Elemental Bow 1">
+        <img src="../assets/images/modeling_gallary/elemental_bow_02.png"
+          alt="Elemental Bow 2">
+        <img src="../assets/images/modeling_gallary/elemental_bow_03.png"
+          alt="Elemental Bow 3">
+      </div>
+
+      <div data-work-media="night_bedroom">
+        <img src="../assets/images/modeling_gallary/night_bedroom_01.png"
+          alt="Night Bedroom 1">
+        <img src="../assets/images/modeling_gallary/night_bedroom_02.png"
+          alt="Night Bedroom 2">
+        <img src="../assets/images/modeling_gallary/night_bedroom_03.png"
+          alt="Night Bedroom 3">
+        <img src="../assets/images/modeling_gallary/night_bedroom_04.png"
+          alt="Night Bedroom 4">
+      </div>
+
+      <div data-work-media="table_files">
+        <img src="../assets/images/modeling_gallary/table_files_01.png"
+          alt="Table Files 1">
+        <img src="../assets/images/modeling_gallary/table_files_02.png"
+          alt="Table Files 2">
+        <img src="../assets/images/modeling_gallary/table_files_03.png"
+          alt="Table Files 3">
+        <img src="../assets/images/modeling_gallary/table_files_04.png"
+          alt="Table Files 4">
+      </div>
+
+      <div data-work-media="shopping_block">
+        <video src="../assets/images/modeling_gallary/shopping_block_video.mp4"
+          controls playsinline preload="metadata"></video>
+        <img src="../assets/images/modeling_gallary/shopping_block_01.png"
+          alt="Shopping Block 1">
+        <img src="../assets/images/modeling_gallary/shopping_block_02.png"
+          alt="Shopping Block 2">
+      </div>
+
+      <div data-work-media="messy_desk">
+        <img src="../assets/images/modeling_gallary/messy_desk_01.png"
+          alt="Messy Desk 1">
+        <img src="../assets/images/modeling_gallary/messy_desk_02.png"
+          alt="Messy Desk 2">
+        <img src="../assets/images/modeling_gallary/messy_desk_03.png"
+          alt="Messy Desk 3">
+      </div>
+
+      <div data-work-media="laptop">
+        <img src="../assets/images/modeling_gallary/laptop_01.png"
+          alt="Laptop 1">
+        <img src="../assets/images/modeling_gallary/laptop_02.png"
+          alt="Laptop 2">
+        <img src="../assets/images/modeling_gallary/laptop_03.png"
+          alt="Laptop 3">
+        <img src="../assets/images/modeling_gallary/laptop_04.png"
+          alt="Laptop 4">
+        <img src="../assets/images/modeling_gallary/laptop_05.png"
+          alt="Laptop 5">
+      </div>
+
+      <div data-work-media="ruby_key">
+        <img src="../assets/images/modeling_gallary/ruby_key.png"
+          alt="Ruby Key">
+      </div>
+
+      <div data-work-media="purple_scythe">
+        <img src="../assets/images/modeling_gallary/purple_scythe_01.png"
+          alt="Purple Scythe 1">
+        <img src="../assets/images/modeling_gallary/purple_scythe_02.png"
+          alt="Purple Scythe 2">
+      </div>
+    </div>
+  </body>
+</html>

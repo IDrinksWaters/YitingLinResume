@@ -164,3 +164,129 @@ document.addEventListener("DOMContentLoaded", () => {
     showImage(0);
     startSlideshow();
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+    const galleryCards = document.querySelectorAll(".modeling-card");
+    const mediaLibrary = document.querySelector(".modeling-media-library");
+
+    const modal = document.getElementById("modeling-modal");
+    const modalTitle = document.getElementById("modeling-modal-title");
+    const modalDescription = document.getElementById("modeling-modal-description");
+    const mediaContent = document.getElementById("modeling-media-content");
+
+    const previousButton = modal.querySelector(".modeling-media-previous");
+    const nextButton = modal.querySelector(".modeling-media-next");
+    const closeButton = modal.querySelector(".modeling-modal-close");
+
+    const currentCounter = document.getElementById("modeling-current-media");
+    const totalCounter = document.getElementById("modeling-total-media");
+
+    let currentMedia = [];
+    let currentIndex = 0;
+    let activeCard = null;
+
+    function updateMedia() {
+        mediaContent.innerHTML = "";
+
+        const media = currentMedia[currentIndex].cloneNode(true);
+
+        mediaContent.appendChild(media);
+
+        currentCounter.textContent = String(currentIndex + 1).padStart(2, "0");
+        totalCounter.textContent = String(currentMedia.length).padStart(2, "0");
+
+        previousButton.style.display = currentMedia.length > 1 ? "" : "none";
+        nextButton.style.display = currentMedia.length > 1 ? "" : "none";
+    }
+
+    function openModal(card) {
+        const workId = card.dataset.work;
+        const mediaGroup = mediaLibrary.querySelector(
+            `[data-work-media="${workId}"]`
+        );
+
+        if (!mediaGroup) return;
+
+        activeCard = card;
+        currentMedia = Array.from(mediaGroup.children);
+        currentIndex = 0;
+
+        modalTitle.textContent = card.querySelector("h3").textContent;
+        modalDescription.textContent = "(enter your text here)";
+
+        updateMedia();
+
+        modal.classList.add("is-open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+
+        closeButton.focus();
+    }
+
+    function closeModal() {
+        if (!modal.classList.contains("is-open")) return;
+
+        const activeVideo = mediaContent.querySelector("video");
+
+        if (activeVideo) {
+            activeVideo.pause();
+        }
+
+        modal.classList.remove("is-open");
+        modal.setAttribute("aria-hidden", "true");
+
+        mediaContent.innerHTML = "";
+        document.body.style.overflow = "";
+
+        if (activeCard) {
+            activeCard.focus();
+        }
+    }
+
+    function showNextMedia() {
+        if (currentMedia.length <= 1) return;
+
+        currentIndex = (currentIndex + 1) % currentMedia.length;
+        updateMedia();
+    }
+
+    function showPreviousMedia() {
+        if (currentMedia.length <= 1) return;
+
+        currentIndex =
+            (currentIndex - 1 + currentMedia.length) % currentMedia.length;
+
+        updateMedia();
+    }
+
+    galleryCards.forEach(card => {
+        card.addEventListener("click", () => {
+            openModal(card);
+        });
+    });
+
+    nextButton.addEventListener("click", showNextMedia);
+    previousButton.addEventListener("click", showPreviousMedia);
+
+    modal.querySelectorAll("[data-modal-close]").forEach(element => {
+        element.addEventListener("click", closeModal);
+    });
+
+    closeButton.addEventListener("click", closeModal);
+
+    document.addEventListener("keydown", event => {
+        if (!modal.classList.contains("is-open")) return;
+
+        if (event.key === "Escape") {
+            closeModal();
+        }
+
+        if (event.key === "ArrowRight") {
+            showNextMedia();
+        }
+
+        if (event.key === "ArrowLeft") {
+            showPreviousMedia();
+        }
+    });
+});
