@@ -66,6 +66,10 @@
                         I mainly work with Blender and Substance Painter to create 3D models for my school projects and group projects, focusing on environment art and props.
                         My style spans both low poly and high poly, depending on the project requirements. Some work are for practing texturing and shading, while others are game-ready.
             </p>
+
+            <p class="body-text">
+                        Note: most of the textures are not my own, they're from 3D substance painter library or other free texture websites. Unless specified, all models are made by me.
+            </p>
           </div>
         </aside>
 
@@ -237,10 +241,10 @@
             <button class="modeling-card" type="button" data-work="messy_desk">
               <div class="modeling-card-image">
                 <img src="../assets/images/modeling_gallary/messy_desk_01.png"
-                  alt="Messy Desk">
+                  alt="Messy Table">
               </div>
               <div class="modeling-card-overlay">
-                <h3>MESSY DESK</h3>
+                <h3>MESSY TABLE</h3>
               </div>
             </button>
 
@@ -309,7 +313,7 @@
           </div>
 
           <div class="modeling-modal-description">
-            <span class="eyebrow">DESCRIPTION</span>
+            <span class="eyebrow" id="modeling-modal-label"></span>
             <p id="modeling-modal-description"></p>
           </div>
         </div>
@@ -343,7 +347,7 @@
     </div>
 
     <div class="modeling-media-library" hidden>
-      <div data-work-media="porter_quad">
+      <div data-work-media="porter_quad" data-label="Environment Practice | WIP | Part of Game Assets" data-description="Porter Quad is the main plaza for UCSC's Porter College, connecting two of the biggest dorm structures together. This environment lets me practice recreating real-world locations to the best of my ability. First, I need to greybox the general shape of each building. Next comes the details, like windows, fences, and plants on the grass planes. This is still a work in progress. Next up is replacing the base colors with actual textures.">
         <img src="../assets/images/modeling_gallary/porter_quad_01.png"
           alt="Porter Quad 1">
         <img src="../assets/images/modeling_gallary/porter_quad_02.png"
@@ -360,7 +364,7 @@
           alt="Porter Quad 7">
       </div>
 
-      <div data-work-media="stereo_speaker">
+      <div data-work-media="stereo_speaker" data-label="Object Modeling | Part of Game Assets" data-description="Designed to look modern and sleek, I've created different variants of stereo speakers for us to choose from. I first looked at examples of how other people model similar speakers, then modeled them myself. Modeling itself didn't take that much time; it's the retopology that took most of it.">
         <img src="../assets/images/modeling_gallary/stereo_speaker_01.png"
           alt="Stereo Speaker 1">
         <img src="../assets/images/modeling_gallary/stereo_speaker_02.png"
@@ -375,7 +379,7 @@
           alt="Stereo Speaker 6">
       </div>
 
-      <div data-work-media="intercom">
+      <div data-work-media="intercom" data-label="Object Modeling | WIP | Part of Game Assets" data-description="This intercom is inspired by the NuTone IS-405L. It's still a work in progress.">
         <img src="../assets/images/modeling_gallary/intercom_01.png"
           alt="Intercom 1">
         <img src="../assets/images/modeling_gallary/intercom_02.png"
@@ -384,35 +388,35 @@
           alt="Intercom 3">
       </div>
 
-      <div data-work-media="computer_screen">
+      <div data-work-media="computer_screen" data-label="Object Modeling | Part of Game Assets" data-description="An old box-style computer screen. The one on the right is the low-poly version, while the one on the left is the high-poly version used to bake details onto the low-poly model in Substance 3D Painter.">
         <img src="../assets/images/modeling_gallary/computer_screen_01.png"
           alt="Computer Screen 1">
         <img src="../assets/images/modeling_gallary/computer_screen_02.png"
           alt="Computer Screen 2">
       </div>
 
-      <div data-work-media="surveillance">
+      <div data-work-media="surveillance" data-label="Object Modeling | Part of Game Assets" data-description="An old-looking surveillance camera. I wanted to give it the feeling that it hasn't been properly maintained. The one on the left is the low-poly version, and the one on the right is the high-poly version used to bake details onto the low-poly model in Substance 3D Painter.">
         <img src="../assets/images/modeling_gallary/surveillance_01.png"
           alt="Surveillance 1">
         <img src="../assets/images/modeling_gallary/surveillance_02.png"
           alt="Surveillance 2">
       </div>
 
-      <div data-work-media="computer_tower">
+      <div data-work-media="computer_tower" data-label="Object Modeling | Part of Game Assets" data-description="Inspired by the Siemens G32904 Industrial Computer, this model pairs up with the old box-style computer screen to create a complete setup. I used the alpha feature in Substance 3D Painter for the text and patterns. The one on the left is the high-poly version, and the one on the right is the low-poly version.">
         <img src="../assets/images/modeling_gallary/computer_tower_01.png"
           alt="Computer Tower 1">
         <img src="../assets/images/modeling_gallary/computer_tower_02.png"
           alt="Computer Tower 2">
       </div>
 
-      <div data-work-media="lab_chair">
+      <div data-work-media="lab_chair" data-label="Object Modeling | Part of Game Assets" data-description="A generic lab chair from my high school, featuring blue fabric and metal parts. First, I made the back support and the seat, then the rest of the frame for the chair.">
         <img src="../assets/images/modeling_gallary/lab_chair_01.png"
           alt="Lab Chair 1">
         <img src="../assets/images/modeling_gallary/lab_chair_02.png"
           alt="Lab Chair 2">
       </div>
 
-      <div data-work-media="interior_design" data-description="Interior design project for a bedroom.">
+      <div data-work-media="interior_design" data-label="Environment Practice" data-description="I've always wanted a room of my own, so I designed this space way before I finally moved into my room for college. The models are not my own; they're borrowed so I can practice spatial composition.">
         <img src="../assets/images/modeling_gallary/interior_design_01.png"
           alt="Interior Design 1">
         <img src="../assets/images/modeling_gallary/interior_design_02.png"
@@ -423,7 +427,7 @@
           alt="Interior Design 4">
       </div>
 
-      <div data-work-media="plasma_rifle">
+      <div data-work-media="plasma_rifle" data-label="Object Modeling" data-description="Based on the R-6 Deadeye from Helldivers 2. I love the game, so I wanted to model one of the guns in it. One of my earliest works, featuring two versions of the same model in different colors. The model is low-poly, and I used a picture for the texture.">
         <img src="../assets/images/modeling_gallary/plasma_rifle_01.png"
           alt="Plasma Rifle 1">
         <img src="../assets/images/modeling_gallary/plasma_rifle_02.png"
@@ -432,7 +436,7 @@
           alt="Plasma Rifle 3">
       </div>
 
-      <div data-work-media="elemental_staff">
+      <div data-work-media="elemental_staff" data-label="Object Modeling" data-description="My first low-poly object. I was looking to make something magic-related, so I picked a staff to model. First came the nature staff with a green gem floating in the center, then the ice version, followed by the fire version. All three models use the same texture, which is just a picture of color charts.">
         <img src="../assets/images/modeling_gallary/elemental_staff_01.png"
           alt="Elemental Staff 1">
         <img src="../assets/images/modeling_gallary/elemental_staff_02.png"
@@ -447,7 +451,7 @@
           alt="Elemental Staff 6">
       </div>
 
-      <div data-work-media="elemental_bow">
+      <div data-work-media="elemental_bow" data-label="Object Modeling" data-description="A continuation of my Elemental Staff project. I wanted to make a bow version for each element, too. This time around, I used picture textures with the addition of the color-picking method I used for the Elemental Staff. A close-up of the nature bow is not available since I lost the original texture files.">
         <img src="../assets/images/modeling_gallary/elemental_bow_01.png"
           alt="Elemental Bow 1">
         <img src="../assets/images/modeling_gallary/elemental_bow_02.png"
@@ -456,7 +460,7 @@
           alt="Elemental Bow 3">
       </div>
 
-      <div data-work-media="night_bedroom">
+      <div data-work-media="night_bedroom" data-label="Environment Practice" data-description="I imagined a nighttime setting where my room sits high up in the sky, and I look out the windows to see skyscrapers standing tall. This is the first time I've touched cloth physics modifiers, with the goal of making the pillows and blankets look more realistic. Testing the modifiers is definitely the most challenging yet fun part. Sometimes the pillows clip through each other, which doesn't look right, but in the end, it all works out.">
         <img src="../assets/images/modeling_gallary/night_bedroom_01.png"
           alt="Night Bedroom 1">
         <img src="../assets/images/modeling_gallary/night_bedroom_02.png"
@@ -467,7 +471,7 @@
           alt="Night Bedroom 4">
       </div>
 
-      <div data-work-media="table_files">
+      <div data-work-media="table_files" data-label="Environment Practice" data-description="Looking to practice interior design, this serves as the first practice scene I made, featuring a notebook, a binder with papers, and the exact table lamp in my house. Set up the table, then the lamp, and then the notebooks, and you have the scene. Figuring out how to make the light glow naturally against the wall was a challenge.">
         <img src="../assets/images/modeling_gallary/table_files_01.png"
           alt="Table Files 1">
         <img src="../assets/images/modeling_gallary/table_files_02.png"
@@ -478,7 +482,7 @@
           alt="Table Files 4">
       </div>
 
-      <div data-work-media="shopping_block">
+      <div data-work-media="shopping_block" data-label="Environment Practice" data-description="My 2025 winter break project. I wanted to make a scene where a shopping center is surrounded by skyscrapers, inspired by Supermarket Together. I first greyboxed the building heights and locations, where the trees would go, and how the roads would be mapped out. Then came the details: windows, trees, and bushes, followed by textures. Putting it into Unreal Engine was another lesson, since I'm not very familiar with this game engine. Understanding the spatial relationship between the player's POV and the buildings was also a challenge.">
         <video src="../assets/images/modeling_gallary/shopping_block_video.mp4"
           controls playsinline preload="metadata"></video>
         <img src="../assets/images/modeling_gallary/shopping_block_01.png"
@@ -487,16 +491,18 @@
           alt="Shopping Block 2">
       </div>
 
-      <div data-work-media="messy_desk">
+      <div data-work-media="messy_desk" data-label="Environment Practice" data-description="Definitely my longest-working scene. I wanted to recreate a busy math major's desk during finals week: books scattered, papers piled up randomly, yet the student still procrastinates and enjoys gaming amidst all the chaos. It took me about a week to set everything up. First, I modeled the individual pieces, then put them in the scene, followed by texturing. Lighting came last.">
         <img src="../assets/images/modeling_gallary/messy_desk_01.png"
-          alt="Messy Desk 1">
+          alt="Messy Table 1">
         <img src="../assets/images/modeling_gallary/messy_desk_02.png"
-          alt="Messy Desk 2">
+          alt="Messy Table 2">
         <img src="../assets/images/modeling_gallary/messy_desk_03.png"
-          alt="Messy Desk 3">
+          alt="Messy Table 3">
+        <img src="../assets/images/modeling_gallary/messy_desk_04.png"
+          alt="Messy Table 4">
       </div>
 
-      <div data-work-media="laptop">
+      <div data-work-media="laptop" data-label="Object Modeling" data-description="Originally as a standalone model, but later turn into part of my messy-desk scene. This is the exact Victus brand laptop I use for all my personal and school work, looking to practice as much as possible, focusing on details and topology. Screen displays the project I've worked on as programmer - Picnic Palooza.">
         <img src="../assets/images/modeling_gallary/laptop_01.png"
           alt="Laptop 1">
         <img src="../assets/images/modeling_gallary/laptop_02.png"
@@ -509,12 +515,12 @@
           alt="Laptop 5">
       </div>
 
-      <div data-work-media="ruby_key">
+      <div data-work-media="ruby_key" data-label="Object Modeling" data-description="A testament to my ability to make weirdly shaped meshes, the Ruby Key is where I tried to make a model as fast as possible. It took me about two hours to make the whole thing, including texturing in Substance 3D Painter.">
         <img src="../assets/images/modeling_gallary/ruby_key.png"
           alt="Ruby Key">
       </div>
 
-      <div data-work-media="purple_scythe">
+      <div data-work-media="purple_scythe" data-label="Object Modeling" data-description="The Purple Scythe serves as practice for the sculpting tools in Blender, taking inspiration from one of my friend's concept art pieces. Half of the time was spent playing with the sculpting tools, and the rest was spent experimenting with textures in Substance 3D Painter. The original texture was a zombie skin, but I turned it purple to make it look more alien-like. With the crystal purple eyes, the whole thing looked alive.">
         <img src="../assets/images/modeling_gallary/purple_scythe_01.png"
           alt="Purple Scythe 1">
         <img src="../assets/images/modeling_gallary/purple_scythe_02.png"

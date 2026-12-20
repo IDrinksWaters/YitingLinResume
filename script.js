@@ -183,6 +183,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     const modalTitle = document.getElementById("modeling-modal-title");
+    const modalLabel = document.getElementById("modeling-modal-label");
     const modalDescription = document.getElementById("modeling-modal-description");
     const modalDescriptionBlock = modal.querySelector(".modeling-modal-description");
     const mediaContent = document.getElementById("modeling-media-content");
@@ -225,6 +226,7 @@ document.addEventListener("DOMContentLoaded", () => {
         currentIndex = 0;
 
         modalTitle.textContent = card.querySelector("h3").textContent;
+        modalLabel.textContent = mediaGroup.dataset.label || "DESCRIPTION";
 
         const description = mediaGroup.dataset.description || "";
         modalDescription.textContent = description;
