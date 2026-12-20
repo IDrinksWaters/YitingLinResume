@@ -87,15 +87,19 @@ button {
   position: fixed;
   inset: 0;
   z-index: -1;
+  overflow: hidden;
 
   background-color: var(--color-black);
 
-  /*
-     To add a background image later, place it in assets/backgrounds/ and set
-     background-image, background-position, background-size and background-repeat here.
-  */
-
   pointer-events: none;
+}
+
+/* Looping gradient video that sits behind every page. */
+.site-background video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 /* ---------- Shared page layout -------- */
