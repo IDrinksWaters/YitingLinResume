@@ -78,9 +78,10 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // Reset mobile navigation if the browser is resized to desktop
-    window.addEventListener("resize", () => {
-        if (window.innerWidth > 700) {
-            setMenuOpen(false);
+    globalThis.addEventListener("resize", () => {
+        if (globalThis.innerWidth > 700) {
+            closeMenu();
+            closeDropdown();
         }
     });
 });
