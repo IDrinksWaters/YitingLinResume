@@ -1,0 +1,47 @@
+# The portfolio is plain static HTML/CSS/JS, so there is no build step:
+# the repository root is uploaded as-is and published to GitHub Pages
+# on every push to CMPM.
+#
+# One-time setup: in the GitHub repo, go to Settings -> Pages ->
+# Build and deployment -> Source and choose "GitHub Actions".
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: ["CMPM"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow only one concurrent deployment, without cancelling an in-progress production deploy.
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          # The whole site lives at the repo root. The action excludes hidden
+          # files/directories (.git, .github) automatically.
+          path: "."
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
